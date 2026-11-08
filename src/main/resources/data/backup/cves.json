@@ -1,0 +1,202 @@
+[
+  {
+    "cveId": "CVE-2021-41773",
+    "product": "Apache HTTP Server",
+    "affectedVersion": "=2.4.49",
+    "cvssScore": 7.5,
+    "severity": "HIGH",
+    "description": "A path normalization flaw in Apache HTTP Server 2.4.49 may allow paths outside configured alias directories to be mapped when affected configurations are present.",
+    "recommendation": "Upgrade Apache HTTP Server to 2.4.51 or newer and review directory access controls.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2021-41773"
+  },
+  {
+    "cveId": "CVE-2021-42013",
+    "product": "Apache HTTP Server",
+    "affectedVersion": ">=2.4.49,<=2.4.50",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "An incomplete fix for path traversal could expose files outside configured directories and, in specific CGI configurations, enable code execution.",
+    "recommendation": "Upgrade to Apache HTTP Server 2.4.51 or later and disable unnecessary CGI functionality.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2021-42013"
+  },
+  {
+    "cveId": "CVE-2019-0211",
+    "product": "Apache HTTP Server",
+    "affectedVersion": ">=2.4.17,<=2.4.38",
+    "cvssScore": 7.8,
+    "severity": "HIGH",
+    "description": "A local privilege escalation issue affected certain Apache scoreboard handling paths.",
+    "recommendation": "Upgrade to a currently supported Apache release supplied by the operating system vendor.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-0211"
+  },
+  {
+    "cveId": "CVE-2023-25690",
+    "product": "Apache HTTP Server",
+    "affectedVersion": ">=2.4.0,<=2.4.55",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "Some mod_proxy configurations using RewriteRule may be susceptible to HTTP request smuggling.",
+    "recommendation": "Upgrade to Apache HTTP Server 2.4.56 or newer and audit proxy rewrite rules.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2023-25690"
+  },
+  {
+    "cveId": "CVE-2024-4577",
+    "product": "PHP",
+    "affectedVersion": ">=8.1.0,<8.1.29",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "PHP CGI on Windows may interpret certain character sequences in a way that can enable argument injection under affected locale configurations.",
+    "recommendation": "Upgrade to PHP 8.1.29, 8.2.20, 8.3.8 or a newer supported security release.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2024-4577"
+  },
+  {
+    "cveId": "CVE-2022-31625",
+    "product": "PHP",
+    "affectedVersion": ">=8.1.0,<8.1.5",
+    "cvssScore": 8.1,
+    "severity": "HIGH",
+    "description": "An insufficient validation issue in PHP may allow an attacker to supply an invalid password to certain MySQL authentication flows.",
+    "recommendation": "Upgrade PHP to 8.1.5 or a later supported release.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2022-31625"
+  },
+  {
+    "cveId": "CVE-2022-31626",
+    "product": "PHP",
+    "affectedVersion": ">=8.1.0,<8.1.5",
+    "cvssScore": 7.5,
+    "severity": "HIGH",
+    "description": "PHP's pg_query_params handling could cause an uninitialized value to be used in certain error paths.",
+    "recommendation": "Upgrade PHP to 8.1.5 or newer and apply distribution security updates.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2022-31626"
+  },
+  {
+    "cveId": "CVE-2022-29400",
+    "product": "WordPress",
+    "affectedVersion": ">=5.9,<6.0",
+    "cvssScore": 6.1,
+    "severity": "MEDIUM",
+    "description": "A stored cross-site scripting condition could occur for specific users with constrained capabilities in affected WordPress versions.",
+    "recommendation": "Upgrade WordPress core and keep themes and plugins current.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2022-29400"
+  },
+  {
+    "cveId": "CVE-2023-2745",
+    "product": "WordPress",
+    "affectedVersion": ">=6.0,<=6.2",
+    "cvssScore": 5.4,
+    "severity": "MEDIUM",
+    "description": "WordPress core could allow directory traversal through translation file handling for users with sufficient privileges.",
+    "recommendation": "Upgrade WordPress to a patched maintenance release and restrict privileged accounts.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2023-2745"
+  },
+  {
+    "cveId": "CVE-2023-22622",
+    "product": "WordPress",
+    "affectedVersion": ">=5.0,<=6.2",
+    "cvssScore": 6.1,
+    "severity": "MEDIUM",
+    "description": "A reflected cross-site scripting issue affected certain WordPress URL handling paths.",
+    "recommendation": "Install the latest WordPress security release and use a restrictive content security policy.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2023-22622"
+  },
+  {
+    "cveId": "CVE-2021-23017",
+    "product": "nginx",
+    "affectedVersion": ">=0.6.18,<=1.20.0",
+    "cvssScore": 7.7,
+    "severity": "HIGH",
+    "description": "A one-byte memory overwrite in the nginx resolver could be triggered by a forged DNS response when the resolver feature is enabled.",
+    "recommendation": "Upgrade nginx to 1.20.1, 1.21.0, or a newer supported release.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2021-23017"
+  },
+  {
+    "cveId": "CVE-2019-20372",
+    "product": "nginx",
+    "affectedVersion": ">=1.13.9,<=1.17.7",
+    "cvssScore": 5.3,
+    "severity": "MEDIUM",
+    "description": "Certain error page configurations could permit HTTP request smuggling behavior.",
+    "recommendation": "Upgrade nginx and review error_page configuration involving URI changes.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-20372"
+  },
+  {
+    "cveId": "CVE-2022-2274",
+    "product": "OpenSSL",
+    "affectedVersion": ">=3.0.0,<3.0.5",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "A heap memory corruption issue could occur during RSA private key operation on affected x86_64 systems.",
+    "recommendation": "Upgrade OpenSSL to 3.0.5 or later using vendor-provided packages.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2022-2274"
+  },
+  {
+    "cveId": "CVE-2022-3602",
+    "product": "OpenSSL",
+    "affectedVersion": ">=3.0.0,<3.0.7",
+    "cvssScore": 7.5,
+    "severity": "HIGH",
+    "description": "A crafted email address in an X.509 certificate could trigger a stack-based buffer overrun in name constraint checking.",
+    "recommendation": "Upgrade OpenSSL to 3.0.7 or a vendor-patched build.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2022-3602"
+  },
+  {
+    "cveId": "CVE-2020-1938",
+    "product": "Apache Tomcat",
+    "affectedVersion": ">=7.0.0,<7.0.100",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "The Apache JServ Protocol connector could expose files and enable further impact when file upload was available.",
+    "recommendation": "Upgrade Tomcat and disable or securely bind the AJP connector when it is unnecessary.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2020-1938"
+  },
+  {
+    "cveId": "CVE-2022-22965",
+    "product": "Apache Tomcat",
+    "affectedVersion": ">=9.0.0,<9.0.62",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "Some Spring MVC applications deployed on Tomcat with specific JDK conditions were exposed to a data binding vulnerability.",
+    "recommendation": "Upgrade the application framework and Tomcat, then validate deployment prerequisites with vendor guidance.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2022-22965"
+  },
+  {
+    "cveId": "CVE-2019-6340",
+    "product": "Drupal",
+    "affectedVersion": ">=8.0,<8.6.10",
+    "cvssScore": 9.8,
+    "severity": "CRITICAL",
+    "description": "Some Drupal REST configurations could permit unsafe deserialization leading to remote code execution.",
+    "recommendation": "Apply the Drupal security advisory update and disable unused web service modules.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-6340"
+  },
+  {
+    "cveId": "CVE-2020-13671",
+    "product": "Drupal",
+    "affectedVersion": ">=8.0,<8.9.9",
+    "cvssScore": 7.5,
+    "severity": "HIGH",
+    "description": "Drupal core did not always sanitize filenames sufficiently when processing uploaded files.",
+    "recommendation": "Upgrade Drupal core to a supported patched release and review uploaded files.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2020-13671"
+  },
+  {
+    "cveId": "CVE-2020-11022",
+    "product": "jQuery",
+    "affectedVersion": ">=1.2,<3.5.0",
+    "cvssScore": 6.1,
+    "severity": "MEDIUM",
+    "description": "Passing untrusted HTML to some jQuery DOM manipulation methods could result in cross-site scripting.",
+    "recommendation": "Upgrade jQuery to 3.5.0 or later and avoid passing untrusted markup to DOM APIs.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022"
+  },
+  {
+    "cveId": "CVE-2019-11358",
+    "product": "jQuery",
+    "affectedVersion": ">=1.0,<3.4.0",
+    "cvssScore": 6.1,
+    "severity": "MEDIUM",
+    "description": "An object extension operation could allow prototype pollution when processing crafted input.",
+    "recommendation": "Upgrade jQuery to 3.4.0 or later and validate objects derived from untrusted input.",
+    "referenceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2019-11358"
+  }
+]

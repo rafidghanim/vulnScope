@@ -1,0 +1,961 @@
+[
+  {
+    "technology": "Apache HTTP Server",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "Apache(?: HTTP Server)?/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "nginx",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "nginx/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Microsoft IIS",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "Microsoft-IIS/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Apache Tomcat",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "(?:Apache-Coyote|Tomcat)/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 90,
+        "versionGroup": 1
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^JSESSIONID=",
+        "confidence": 50
+      },
+      {
+        "source": "HTML",
+        "pattern": "<title>Apache Tomcat(?:/([0-9]+(?:\\.[0-9]+)+))?</title>",
+        "confidence": 90,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "LiteSpeed",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "^LiteSpeed$",
+        "confidence": 95
+      },
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "LiteSpeed/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Caddy",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "^Caddy$",
+        "confidence": 95
+      }
+    ]
+  },
+  {
+    "technology": "OpenResty",
+    "type": "WEB_SERVER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "openresty/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "PHP",
+    "type": "PROGRAMMING_LANGUAGE",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "PHP/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^PHPSESSID=",
+        "confidence": 65
+      }
+    ]
+  },
+  {
+    "technology": "Java",
+    "type": "PROGRAMMING_LANGUAGE",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^JSESSIONID=",
+        "confidence": 55
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "\\b(?:Servlet|JSP)\\b",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Node.js",
+    "type": "PROGRAMMING_LANGUAGE",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "Node\\.js",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "ASP.NET",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "ASP\\.NET",
+        "confidence": 90
+      },
+      {
+        "source": "HEADER",
+        "header": "X-AspNet-Version",
+        "pattern": "([0-9]+(?:\\.[0-9]+)+)",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^ASP\\.NET_SessionId=",
+        "confidence": 65
+      }
+    ]
+  },
+  {
+    "technology": "ASP.NET Core",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-AspNetCore-Version",
+        "pattern": "([0-9]+(?:\\.[0-9]+)+)",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^\\.AspNetCore\\.(?:Session|Antiforgery|Cookies)",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Express",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "^Express$",
+        "confidence": 90
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^connect\\.sid=",
+        "confidence": 65
+      }
+    ]
+  },
+  {
+    "technology": "Laravel",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^(?:laravel_session|XSRF-TOKEN)=",
+        "confidence": 60
+      },
+      {
+        "source": "HTML",
+        "pattern": "name=[\\\"']csrf-token[\\\"']",
+        "confidence": 45
+      }
+    ]
+  },
+  {
+    "technology": "Symfony",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^sf_redirect=",
+        "confidence": 75
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "Symfony",
+        "confidence": 85
+      },
+      {
+        "source": "HTML",
+        "pattern": "_profiler/wdt",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Django",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^(?:csrftoken|sessionid)=",
+        "confidence": 55
+      },
+      {
+        "source": "HTML",
+        "pattern": "name=[\\\"']csrfmiddlewaretoken[\\\"']",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Flask",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "Werkzeug/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 80,
+        "versionGroup": 1
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^session=eyJ",
+        "confidence": 45
+      }
+    ]
+  },
+  {
+    "technology": "Spring",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^JSESSIONID=",
+        "confidence": 45
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Application-Context",
+        "pattern": ".+",
+        "confidence": 85
+      },
+      {
+        "source": "HTML",
+        "pattern": "Whitelabel Error Page",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Ruby on Rails",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "Phusion Passenger",
+        "confidence": 60
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Request-Id",
+        "pattern": ".+",
+        "confidence": 65
+      },
+      {
+        "source": "HTML",
+        "pattern": "<meta name=[\\\"']csrf-param[\\\"'] content=[\\\"']authenticity_token[\\\"']",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "WordPress",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "WordPress\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "/wp-(?:content|includes)/",
+        "confidence": 80
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^wordpress_(?:logged_in|sec)_",
+        "confidence": 75
+      }
+    ]
+  },
+  {
+    "technology": "Drupal",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "Drupal\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "Drupal\\.settings|sites/default/files/",
+        "confidence": 80
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Generator",
+        "pattern": "Drupal\\s*([0-9]+)?",
+        "confidence": 90,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Joomla",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "Joomla!?\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "/media/system/js/|option=com_",
+        "confidence": 75
+      }
+    ]
+  },
+  {
+    "technology": "Magento",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "Mage\\.Cookies|static/version[0-9]+/frontend/",
+        "confidence": 85
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^(?:mage-cache-sessid|mage-messages)=",
+        "confidence": 80
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "mage/(?:cookies|requirejs)",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Ghost",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "Ghost\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "Ghost",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "TYPO3",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "TYPO3(?:\\s*CMS)?\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "/typo3conf/|/typo3temp/",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "PrestaShop",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "PrestaShop\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^PrestaShop-[a-f0-9]+=",
+        "confidence": 85
+      },
+      {
+        "source": "HTML",
+        "pattern": "var prestashop\\s*=",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Shopify",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "cdn\\.shopify\\.com/",
+        "confidence": 85
+      },
+      {
+        "source": "HEADER",
+        "header": "X-ShopId",
+        "pattern": ".+",
+        "confidence": 90
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^_shopify_s=",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Moodle",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^MoodleSession=",
+        "confidence": 90
+      },
+      {
+        "source": "HTML",
+        "pattern": "M\\.cfg\\s*=\\s*\\{",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "MediaWiki",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "MediaWiki\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "/w/load\\.php\\?.*modules=",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Strapi",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "^Strapi",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "WooCommerce",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "META_GENERATOR",
+        "pattern": "WooCommerce\\s*([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "/wp-content/plugins/woocommerce/",
+        "confidence": 85
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^woocommerce_(?:cart_hash|items_in_cart)=",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "React",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "data-reactroot|__REACT_DEVTOOLS_GLOBAL_HOOK__",
+        "confidence": 80
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "react(?:\\.production)?(?:\\.min)?\\.js",
+        "confidence": 75
+      }
+    ]
+  },
+  {
+    "technology": "Angular",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "ng-version=[\\\"']([0-9]+(?:\\.[0-9]+)+)[\\\"']",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "(?:angular|runtime)\\.[a-f0-9]+\\.js",
+        "confidence": 60
+      }
+    ]
+  },
+  {
+    "technology": "Vue",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "data-v-[a-f0-9]{6,}|__VUE__",
+        "confidence": 75
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "vue(?:\\.runtime)?(?:\\.global)?(?:\\.prod)?(?:\\.min)?\\.js",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "jQuery",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "SCRIPT",
+        "pattern": "jquery(?:-|\\.)([0-9]+(?:\\.[0-9]+)+)(?:\\.slim)?(?:\\.min)?\\.js",
+        "confidence": 90,
+        "versionGroup": 1
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "jquery(?:\\.min)?\\.js\\?ver=([0-9]+(?:\\.[0-9]+)+)",
+        "confidence": 85,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Bootstrap",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "STYLESHEET",
+        "pattern": "bootstrap(?:-([0-9]+(?:\\.[0-9]+)+))?(?:\\.min)?\\.css",
+        "confidence": 80,
+        "versionGroup": 1
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "bootstrap(?:\\.bundle)?(?:-([0-9]+(?:\\.[0-9]+)+))?(?:\\.min)?\\.js",
+        "confidence": 80,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Next.js",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<script id=[\\\"']__NEXT_DATA__[\\\"']",
+        "confidence": 90
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "Next\\.js(?:\\s*([0-9]+(?:\\.[0-9]+)+))?",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "/_next/static/",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Nuxt",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "window\\.__NUXT__|id=[\\\"']__nuxt[\\\"']",
+        "confidence": 90
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "/_nuxt/",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Svelte",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "class=[\\\"'][^\\\"']*svelte-[a-z0-9]+",
+        "confidence": 80
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "/_app/immutable/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Cloudflare",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "^cloudflare$",
+        "confidence": 95
+      },
+      {
+        "source": "HEADER",
+        "header": "CF-Ray",
+        "pattern": ".+",
+        "confidence": 95
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^__cf_bm=",
+        "confidence": 80
+      }
+    ]
+  },
+  {
+    "technology": "Varnish",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Varnish",
+        "pattern": ".+",
+        "confidence": 90
+      },
+      {
+        "source": "HEADER",
+        "header": "Via",
+        "pattern": "varnish(?:\\s*\\(Varnish/([0-9]+(?:\\.[0-9]+)+)\\))?",
+        "confidence": 85,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "HAProxy",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^SERVERID=",
+        "confidence": 45
+      },
+      {
+        "source": "HTML",
+        "pattern": "HAProxy Statistics Report",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Traefik",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<title>Traefik</title>",
+        "confidence": 90
+      },
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "^Traefik$",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Keycloak",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/realms/[^/]+/protocol/openid-connect|/auth/realms/",
+        "confidence": 85
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^KEYCLOAK_(?:SESSION|IDENTITY)=",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "phpMyAdmin",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^phpMyAdmin=",
+        "confidence": 90
+      },
+      {
+        "source": "HTML",
+        "pattern": "<title>phpMyAdmin(?:\\s*([0-9]+(?:\\.[0-9]+)+))?</title>",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Grafana",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "window\\.grafanaBootData",
+        "confidence": 95
+      },
+      {
+        "source": "COOKIE",
+        "pattern": "^grafana_session=",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Jenkins",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Jenkins",
+        "pattern": "([0-9]+(?:\\.[0-9]+)+)",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Hudson",
+        "pattern": ".+",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "GitLab",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^_gitlab_session=",
+        "confidence": 90
+      },
+      {
+        "source": "HTML",
+        "pattern": "content=[\\\"']GitLab[\\\"']",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Kong",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Via",
+        "pattern": "kong/([0-9]+(?:\\.[0-9]+)+)",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "kong/([0-9]+(?:\\.[0-9]+)+)",
+        "confidence": 95,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Kong-Proxy-Latency",
+        "pattern": ".+",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Apache APISIX",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "APISIX/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 95,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Swagger UI",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<div id=[\\\"']swagger-ui[\\\"']|SwaggerUIBundle",
+        "confidence": 90
+      },
+      {
+        "source": "SCRIPT",
+        "pattern": "swagger-ui-bundle(?:\\.min)?\\.js",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Roundcube",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^roundcube_sessid=",
+        "confidence": 90
+      },
+      {
+        "source": "HTML",
+        "pattern": "rcmail\\.init\\(",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Nextcloud",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^nc_sameSiteCookielax=",
+        "confidence": 80
+      },
+      {
+        "source": "HTML",
+        "pattern": "<meta name=[\\\"']apple-itunes-app[\\\"'] content=[\\\"']app-id=1125420102",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "ModSecurity",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "mod_security/?([0-9]+(?:\\.[0-9]+)+)?",
+        "confidence": 90,
+        "versionGroup": 1
+      }
+    ]
+  }
+]

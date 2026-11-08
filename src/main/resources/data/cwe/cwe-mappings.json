@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "name": "MITRE Common Weakness Enumeration",
+    "view": "CWE-699",
+    "file": "699.csv",
+    "note": "Software Development View (405 entries). Not a complete CWE catalog; entries outside CWE-699 are verified against official MITRE CWE documentation."
+  },
+  "mappings": [
+    {
+      "findingId": "VULNSCOPE-DISCLOSURE-001",
+      "cweId": "CWE-548",
+      "cweName": "Exposure of Information Through Directory Listing",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Scanner observed structured directory index HTML (Index of / Parent Directory) with HTTP 200 rather than an application page.",
+      "evidenceRequirements": [
+        "HTTP 200 HTML response with structured directory index markers"
+      ],
+      "limitations": [
+        "Not present in CWE-699.csv; verified against official MITRE CWE-548.",
+        "Exposed files may be intentionally public and require manual sensitivity review."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-DIR-001",
+      "cweId": "CWE-548",
+      "cweName": "Exposure of Information Through Directory Listing",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Probed directory path returned HTTP 200 with verified Apache, Nginx, or Express serve-index directory listing structure (SPA fallbacks excluded).",
+      "evidenceRequirements": [
+        "HTTP 200 non-SPA response matching directory index heading and listing structure"
+      ],
+      "limitations": [
+        "Not present in CWE-699.csv; verified against official MITRE CWE-548.",
+        "Incomplete responses use lower finding confidence and require manual confirmation."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-ERROR-001",
+      "cweId": "CWE-209",
+      "cweName": "Generation of Error Message Containing Sensitive Information",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Scanner observed an unhandled runtime stack trace or framework exception signature (Java, Python, PHP, .NET, SQLSTATE, or Node.js/Express frames) in the HTTP response.",
+      "evidenceRequirements": [
+        "Matched stack trace or runtime exception signature in response body"
+      ],
+      "limitations": [
+        "MITRE Vulnerability Mapping label is not included in 699.csv; verified as Base weakness CWE-209."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-ERROR-002",
+      "cweId": "CWE-209",
+      "cweName": "Generation of Error Message Containing Sensitive Information",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Scanner observed specific database engine or ORM error signatures (e.g., SQLITE_ERROR, SequelizeDatabaseError, MongoServerError) rather than generic error text.",
+      "evidenceRequirements": [
+        "Specific database or ORM exception signature in response body"
+      ],
+      "limitations": [
+        "Indicates error disclosure only; does not prove SQL or NoSQL injection."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-PATH-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "CWE-22 (Improper Limitation of a Pathname to a Restricted Directory) applies only when scanner evidence proves improper pathname restriction and unauthorized file access; passive scanning does not verify this.",
+      "evidenceRequirements": [
+        "Confirmed unauthorized file read or traversal outside restricted directory"
+      ],
+      "limitations": [
+        "No active path-traversal exploitation module exists in VulnScope."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-INFO-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "A Server response header banner alone does not automatically prove CWE-200 (Exposure of Sensitive Information to an Unauthorized Actor).",
+      "evidenceRequirements": [
+        "Evidence that disclosed information is sensitive and unauthorized"
+      ],
+      "limitations": [
+        "Banner disclosure is informational reconnaissance, not an automatically confirmed weakness."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-INFO-002",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "An X-Powered-By header alone does not automatically prove CWE-200.",
+      "evidenceRequirements": [
+        "Evidence of sensitive unauthorized data exposure"
+      ],
+      "limitations": [
+        "Informational technology banner only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-INFO-003",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "An X-AspNet-Version header alone does not automatically prove CWE-200.",
+      "evidenceRequirements": [
+        "Evidence of sensitive unauthorized data exposure"
+      ],
+      "limitations": [
+        "Informational version banner only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-EXPOSED-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "A generic exposed endpoint (e.g., /api-docs, /swagger.json, /metrics) is not automatically sensitive information disclosure without confirming the data is non-public and sensitive.",
+      "evidenceRequirements": [
+        "Manual verification that the exposed resource contains non-public sensitive data"
+      ],
+      "limitations": [
+        "Public API specs or intentional telemetry endpoints may be expected."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-CORS-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Access-Control-Allow-Origin: * alone does not automatically prove an exploitable CORS weakness (CWE-942), as browsers block credentials with wildcard origins and public APIs may intend cross-origin reads.",
+      "evidenceRequirements": [
+        "Authenticated sensitive endpoint exposing data to untrusted origins"
+      ],
+      "limitations": [
+        "Passive wildcard header check cannot determine endpoint sensitivity."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-CORS-002",
+      "cweId": "CWE-942",
+      "cweName": "Permissive Cross-domain Policy with Untrusted Domains",
+      "mappingStatus": "NEEDS_REVIEW",
+      "confidence": "MEDIUM",
+      "justification": "Dynamic Origin reflection was observed, but exploitability depends on whether Access-Control-Allow-Credentials: true is paired with authenticated sensitive endpoints.",
+      "evidenceRequirements": [
+        "Reflected untrusted Origin in Access-Control-Allow-Origin",
+        "Access-Control-Allow-Credentials: true on an authenticated endpoint"
+      ],
+      "limitations": [
+        "Unauthenticated scans cannot verify whether session cookies or sensitive user data are exposed."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-REFLECT-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Benign alphanumeric reflection does not prove improper neutralization of script/HTML syntax (CWE-79); executable payloads are intentionally never sent.",
+      "evidenceRequirements": [
+        "Manual verification of unencoded HTML/script metacharacter rendering"
+      ],
+      "limitations": [
+        "Canary is alphanumeric only and does not test <, >, \", or ' encoding."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HEADER-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Absence of Content-Security-Policy is a missing defense-in-depth header and does not by itself establish a specific exploitable CWE.",
+      "evidenceRequirements": [
+        "Specific injection or unsafe content-loading weakness"
+      ],
+      "limitations": [
+        "Missing hardening header only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HEADER-002",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Absence of Strict-Transport-Security on a single HTTPS response is a missing hardening header and does not prove cleartext transmission.",
+      "evidenceRequirements": [
+        "Observed cleartext downgrade or unencrypted sensitive transmission"
+      ],
+      "limitations": [
+        "Missing hardening header only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HEADER-003",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Absence of X-Content-Type-Options is a missing defense-in-depth header and does not independently establish a specific CWE.",
+      "evidenceRequirements": [
+        "Confirmed MIME-sniffing execution vector"
+      ],
+      "limitations": [
+        "Missing hardening header only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HEADER-004",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Absence of Referrer-Policy is a missing privacy/hardening header and does not automatically prove CWE-200.",
+      "evidenceRequirements": [
+        "Sensitive token or data observed leaking via Referer header"
+      ],
+      "limitations": [
+        "Missing hardening header only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HEADER-005",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Absence of Permissions-Policy is a missing hardening header and does not independently establish a specific CWE.",
+      "evidenceRequirements": [
+        "Unauthorized browser capability abuse"
+      ],
+      "limitations": [
+        "Missing hardening header only."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HEADER-006",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "Absence of X-Frame-Options alone does not prove CWE-1021 (Improper Restriction of Rendered UI Layers or Frames) because CSP frame-ancestors may still protect the page.",
+      "evidenceRequirements": [
+        "Absence of both X-Frame-Options and CSP frame-ancestors on a sensitive action page"
+      ],
+      "limitations": [
+        "HEADER_MISSING rule checks only X-Frame-Options."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-HTTP-001",
+      "cweId": null,
+      "cweName": null,
+      "mappingStatus": "UNMAPPED",
+      "confidence": "LOW",
+      "justification": "An OPTIONS Allow header advertising TRACE, PUT, or DELETE does not prove those methods are actually enabled, unauthenticated, or dangerous (CWE-749).",
+      "evidenceRequirements": [
+        "Verification that an unsafe method is actually executable without authorization"
+      ],
+      "limitations": [
+        "VulnScope does not invoke PUT, DELETE, or TRACE."
+      ],
+      "mitreMappingLabel": "UNAVAILABLE"
+    },
+    {
+      "findingId": "VULNSCOPE-REDIRECT-001",
+      "cweId": "CWE-601",
+      "cweName": "URL Redirection to Untrusted Site",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Controlled baseline vs external canary verification confirmed 3xx Location redirection to an untrusted external host without following the redirect.",
+      "evidenceRequirements": [
+        "HTTP 3xx status and Location header resolving to external canary host"
+      ],
+      "limitations": [
+        "Allowlist-bypass evasion payloads are not probed."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-REFLECT-001",
+      "cweId": "CWE-79",
+      "cweName": "Improper Neutralization of Input During Web Page Generation",
+      "mappingStatus": "REVIEWED",
+      "confidence": "MEDIUM",
+      "justification": "Applies only when unencoded delimiters or script/attribute breakout indicators are observed; encoded reflection observations omit CWE-79.",
+      "evidenceRequirements": [
+        "Unencoded delimiter reflection in HTML, attribute, URL, or JavaScript context"
+      ],
+      "limitations": [
+        "Server-side HTTP verification only; browser JS execution is not validated."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-SSTI-001",
+      "cweId": "CWE-1336",
+      "cweName": "Improper Neutralization of Special Elements Used in a Template Engine",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Two independent harmless arithmetic expressions evaluated relative to the baseline response region.",
+      "evidenceRequirements": [
+        "Baseline-absent evaluation of two independent arithmetic expressions"
+      ],
+      "limitations": [
+        "Does not identify specific template engines or execute code."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-SQLI-001",
+      "cweId": "CWE-89",
+      "cweName": "Improper Neutralization of Special Elements used in an SQL Command",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Non-destructive quote-balance differential triggered an SQL syntax error absent in baseline and restored baseline behavior on balanced quotes.",
+      "evidenceRequirements": [
+        "Differential SQL error on unbalanced quote with recovery on balanced quote"
+      ],
+      "limitations": [
+        "Static database error disclosure alone is not classified as SQL injection."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    },
+    {
+      "findingId": "VULNSCOPE-CORS-002",
+      "cweId": "CWE-942",
+      "cweName": "Permissive Cross-domain Policy with Untrusted Domains",
+      "mappingStatus": "REVIEWED",
+      "confidence": "HIGH",
+      "justification": "Server reflected an arbitrary untrusted Origin header in Access-Control-Allow-Origin.",
+      "evidenceRequirements": [
+        "Access-Control-Allow-Origin matching supplied untrusted Origin"
+      ],
+      "limitations": [
+        "Sensitivity of response data requires manual review."
+      ],
+      "mitreMappingLabel": "ALLOWED"
+    }
+  ]
+}

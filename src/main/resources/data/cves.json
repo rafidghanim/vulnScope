@@ -1,0 +1,1567 @@
+[
+  {
+    "technology": "15Zine",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/15zine/assets/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Accessally",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<div\\ id=\"accessally\\-testing\\-data\"",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Acf Frontend Form Element",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "acf\\-frontend\\-form\\-element",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Acf To Rest Api",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "acf\\-to\\-rest\\-api\\\\/class\\-acf\\-to\\-rest\\-api\\.php",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Activemq",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "org\\.apache\\.activemq",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Ad Inserter Pro",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "ad\\-inserter",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Airflow",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "foo\\ was\\ passed\\ in\\ via\\ Airflow\\ CLI\\ Test\\ command\\ with\\ value\\ \\{\\{\\ params\\.foo\\ \\}\\}",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Alert Before You Post",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/alert\\-before\\-your\\-post/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "All In One Event Calendar",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "All\\-in\\-One\\ Event\\ Calendar",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Api Bearer Auth",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/api\\-bearer\\-auth/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Bagisto",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "\"name\":\\ \"bagisto/bagisto\"",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "Bagisto\\ Laravel\\ E\\-Commerce",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Bello",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "bold\\-themes\\.com/bello",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "wp\\-content/themes/bello/fonts",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Booking",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "Updated\\ option\\ \"nd_booking_plugin_dev_mode\"\\ with\\ 1\\.",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "Updated\\ option\\ \"nd_booking_plugin_dev_mode\"\\ with\\ the\\ same\\ value\\.",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Builder",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "themify\\-builder",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Car Repair Services \\& Auto Mechanic",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/car\\-repair\\-services/css",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/car\\-repair\\-services/js",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "id=\"car\\-repair\\-services\\-",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Cas",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "themes/cas",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Catch Breadcrumb",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "catch\\-breadcrumb",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Citybook",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/citybook",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Clickdesk Live Support Live Chat Plugin",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "ClickDesk\\ Live\\ Support\\ \\-\\ Live\\ Chat",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Confluence",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "confluence\\-init\\.properties",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Confluence Data Center",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<display\\-name>Confluence</display\\-name>",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "com\\.atlassian\\.confluence\\.setup\\.ConfluenceAppConfig",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Contact Form",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "contact\\-form\\-by\\-supsystic",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Couchdb",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "org\\.couchdb\\.user:poc",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Craft Cms",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "Craft\\ CMS",
+        "confidence": 85
+      }
+    ]
+  },
+  {
+    "technology": "Directorist",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "directorist\\-authors__card__details__top",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "directorist\\-authors__card__info\\-list",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Download Manager",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wpdm\\-download\\-link\\ download\\-on\\-click",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Drag And Drop Multiple File Upload Contact Form 7",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wpcf7\\-drag\\-n\\-drop\\-file",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Duplicator",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<title>Duplicator</title>",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "Duplicator\\ \\-\\ WordPress\\ Migration",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "E Business Suite",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "061ea306\\-46ef\\-11f0\\-ad94\\-f3d183b0689a",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "<!\\-\\-\\ ibeCZzpRuntimeIncl\\.jsp\\ end\\ \\-\\->",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Easy Forms For Mailchimp",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "yikes\\-inc\\-easy\\-mailchimp\\-extender",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Elementor Pro",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "elementor\\-form",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Emag Marketplace Connector",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/emag\\-marketplace\\-connector/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Erxes",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "window\\.erxesEnv",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Eventon",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/eventON/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "External Media Without Import",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "external\\-media\\-without\\-import",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "File Manager",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wp\\-content/uploads/wp\\-file\\-manager\\-pro/fm_backup",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Flowise",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "\\.flowise/storage",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Fluig",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "fluig://",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Foogallery",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "foogallery\\-image\\-edit\\-modal",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Formcraft3",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/formcraft3/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Forminator",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "forminator\\-field\\-upload",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Fusion Builder",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "fusion\\-builder",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Fv Flowplayer Video Player",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<h1>FV\\ Player\\ Stats</h1>",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "G Auto Hyperlink",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "g\\-auto\\-hyperlink\\-edit",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Ganglia Web",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "ganglia_form\\.submit\\(\\)",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Geoserver",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "geoserver\\.web",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Goto",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "goto\\-tour\\-list\\-js\\-extra",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Grav Cms",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/themes/grav",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "data\\-grav\\-",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Heat Trackr",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/heat\\-trackr/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Hoteldruid",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "HotelDruid</a>",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Import Legacy Media",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/import\\-legacy\\-media/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Jackson Databind",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "com\\.fasterxml\\.jackson\\.databind",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Jannah",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/jannah/assets/",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "attachment\\-jannah\\-image\\-",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Jboss Application Server",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "cannot\\ be\\ cast\\ to\\ org\\.jboss\\.mq\\.il\\.http\\.HTTPILRequest",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Jboss Enterprise Application Platform",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "jboss\\.system:type",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "org\\.jboss\\.console",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Jira",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<groupId>com\\.atlassian\\.jira</groupId>",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "<title>Manage\\ Filters\\ \\-\\ Jira</title>",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Jobsearch Wp Job Board",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wp\\-jobsearch",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Kaswara",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "STYLESHEET",
+        "pattern": "style\\.css",
+        "confidence": 75
+      }
+    ]
+  },
+  {
+    "technology": "Kivicare",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/kivicare\\-clinic\\-management\\-system",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Kylin",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "kylin\\.metadata\\.url",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Learnpress",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/learnpress",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Mailinspector",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/mailinspector/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Marimo",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "<marimo\\-filename",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Masterstudy Lms",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "masterstudy\\-student\\-course\\-card",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Maxsite Cms",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/maxsite/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Mcp Atlassian",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Mcp-Session-Id",
+        "pattern": "\\s*([a-f0-9]+)",
+        "confidence": 90
+      },
+      {
+        "source": "HEADER",
+        "header": "mcp-session-id",
+        "pattern": "\\s*([a-f0-9-]+)",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Mcp For Argocd",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "mcp-session-id",
+        "pattern": "\\s*([0-9a-fA-F-]{36})",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Microsoft Exchange Server",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-OWA-Version",
+        "pattern": "\\s*([0-9]+\\.[0-9]+\\.[0-9]+(?:\\.[0-9]+)?)",
+        "confidence": 90,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "Microsoft\\.Exchange\\.Clients\\.Owa2\\.Server\\.Core\\.OwaADUserNotFoundException",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Mlflow",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "gunicorn",
+        "confidence": 85
+      },
+      {
+        "source": "HTML",
+        "pattern": "mlflow\\.prompt\\.is_prompt",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Moodle",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "moodle\\-editor",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Ninja",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/shortcode\\-ninja/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Ninja Forms",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/ninja\\-forms",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Node Red Dashboard",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "Node\\-RED\\ web\\ server\\ is\\ listening",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Nova Lite",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "nova\\-lite",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Opal Estate Pro",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "opalestate\\-register\\-nonce",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Orion Platform",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "SolarWinds\\.Orion\\.Core\\.",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "PHP",
+    "type": "PROGRAMMING_LANGUAGE",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "(?im)^(?:X-Powered-By|Server):[^\\r\\n]*\\bPHP/([0-9]+\\.[0-9]+\\.[0-9]+(?:(?:[-+~_A-Za-z]|\\.[A-Za-z])[0-9A-Za-z._+~-]*)?)(?:[ \\t;,)\\r]|$)",
+        "confidence": 85,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "(?im)^(?:X-Powered-By|Server):[^\\r\\n]*\\bPHP/([0-9]+\\.[0-9]+\\.[0-9]+[^\\s;,)]*)",
+        "confidence": 85,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "(?im)^(?:x-powered-by:\\s*PHP/|server:[^\\r\\n]*?\\bPHP[/ ])([0-9]+\\.[0-9]+\\.[0-9]+)",
+        "confidence": 85,
+        "versionGroup": 1
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "\\s*PHP/(7\\.(0|1|2|3)\\.[0-9]+|5\\.[0-9]+\\.[0-9]+)",
+        "confidence": 85
+      },
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "\\s*PHP/([0-9]+\\.[0-9]+\\.[0-9]+)",
+        "confidence": 90,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Pandora Fms",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "COOKIE",
+        "pattern": "^PHPSESSID=",
+        "confidence": 65
+      }
+    ]
+  },
+  {
+    "technology": "Payment Gateway",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "paytm\\-payments\\.css",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Pdf Generator For Wordpress",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "pdf\\-generator\\-for\\-wp",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Photo Gallery",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wp\\-content/uploads/photo\\-gallery",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Php Fusion",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "infusion_db\\.php",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Pondol Formmail",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/pondol\\-formmail/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Post Timeline",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "post\\-timeline",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Qards",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/qards/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Real Estate 7",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/realestate",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "SAP NetWeaver",
+    "type": "FRAMEWORK",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "(?i)SAP J2EE Engine/(\\d+\\.\\d+)",
+        "confidence": 85,
+        "versionGroup": 1
+      },
+      {
+        "source": "HTML",
+        "pattern": "sap\\-wd\\-cltwndid",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Scoreme",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/themes/scoreme/style",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Screenconnect",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Server",
+        "pattern": "ScreenConnect/([0-9]+\\.[0-9]+\\.[0-9]+)",
+        "confidence": 85,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Sell Media",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "id=\"sell\\-media\\-search\\-text\"\\ class=\"sell\\-media\\-search\\-text\"",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Seo Automatic Seo Tools",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "seo\\-automatic\\-seo\\-tools",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Sharepoint Server",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "MicrosoftSharePointTeamServices",
+        "pattern": "\\s*([0-9]+\\.[0-9]+\\.[0-9]+\\.[0-9]+)",
+        "confidence": 90,
+        "versionGroup": 1
+      }
+    ]
+  },
+  {
+    "technology": "Sis Rewe Go",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "SIS\\-REWE",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Spring Boot",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "org\\.springframework",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Store Locator",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/agile\\-store\\-locator",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Swift Performance Lite",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/swift\\-performance\\-lite",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Swipehq Payment Gateway Woocommerce",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/swipehq\\-payment\\-gateway\\-woocommerce/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Teamcity",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "teamcity-agentsessionid",
+        "pattern": "([^\\r\\n]+)",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Telerik Reporting",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "Telerik\\.ReportViewer\\.axd\\?name=Resources",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "The Events Calendar",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "the\\-events\\-calendar",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "the\\-events\\-calendar/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "The Plus Addons For Elementor",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "the\\-plus\\-addons\\-for\\-elementor",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Ti Woocommerce Wishlist",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "data\\-tinvwl_product_id=\"",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Tika",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "org\\.apache\\.tika\\.parser\\.gdal\\.GDALParse",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Tradedoubler Affiliate Tracker",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "tradedoubler\\-affiliate\\-tracker",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Transposh Wordpress Translation",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "Transposh",
+        "pattern": "v-[0-9.]+",
+        "confidence": 90
+      }
+    ]
+  },
+  {
+    "technology": "Ultimate Maps",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/ultimate\\-maps\\-by\\-supsystic/modules/maps/css/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Videos Sync Pdf",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "REPERTOIRE_VIDEOSYNCPDFreglages/Menu_Plugins/tout\\.php",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Vr Calendar",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "vrc\\-calendar",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Web Directory Free",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/web\\-directory\\-free",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Woocommerce Product Addon",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "woocommerce\\-product\\-addon",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Woot",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "woot\\-content\\-in\\-popup",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "woot\\-system",
+        "confidence": 70
+      },
+      {
+        "source": "HTML",
+        "pattern": "woot\\-table",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "WordPress",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "WordPress</title>",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Workflow Cps",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "workflow\\-cps",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp Facethumb",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "WP\\-FaceThumb\\ ===",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp File Upload",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wp\\-file\\-upload/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp Gdpr Compliance",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "toplevel_page_wp\\-gdpr\\-compliance",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp Go Maps",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/wp\\-google\\-maps",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp Hotel Booking",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wp\\-hotel\\-booking",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp Optimize,Srbtranslatin",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/wp\\-optimize",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wp Umbrella",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/wp\\-health",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wpb Show Core",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wpb\\-show\\-core",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Wpzoom Portfolio",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "wpzoom\\-ajax\\-portfolio\\-items",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Xstream",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "com\\.thoughtworks\\.xstream",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Xwiki",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "data\\-xwiki",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Xwiki Platform Distribution Flavor Main",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "xwiki\\.extension\\.job",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Yamcs",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "value=\"yamcs\\-web\"",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Yousaytoo",
+    "type": "CMS",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "/wp\\-content/plugins/yousaytoo\\-auto\\-publishing\\-plugin/",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "Zoneminder",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HTML",
+        "pattern": "ZoneMinder</a>",
+        "confidence": 70
+      }
+    ]
+  },
+  {
+    "technology": "phpMyAdmin",
+    "type": "OTHER",
+    "rules": [
+      {
+        "source": "HEADER",
+        "header": "X-Powered-By",
+        "pattern": "PHP/([0-9.]+)",
+        "confidence": 90,
+        "versionGroup": 1
+      }
+    ]
+  }
+]
