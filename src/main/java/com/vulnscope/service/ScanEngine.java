@@ -1,4 +1,3 @@
-// TODO(rafid): wire auth discovery and verification budget checks
 package com.vulnscope.service;
 
 import com.vulnscope.auth.AuthConfig;
