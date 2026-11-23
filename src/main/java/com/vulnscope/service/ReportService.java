@@ -1,4 +1,3 @@
-// TODO(rafid): verify report export error propagation
 package com.vulnscope.service;
 
 import com.vulnscope.exception.ReportExportException;
