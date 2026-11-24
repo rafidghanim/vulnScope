@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fitToWidth="true" hbarPolicy="NEVER" styleClass="page-scroll">
+    <content>
+        <VBox spacing="10">
+            <children>
+                <HBox spacing="12" alignment="CENTER_LEFT" styleClass="status-strip">
+                    <VBox spacing="1"><Label text="DEFINITIONS" styleClass="mini-label"/><Label fx:id="loadedLabel" text="0" styleClass="status-value"/></VBox>
+                    <Separator orientation="VERTICAL"/>
+                    <VBox spacing="1"><Label text="CVE" styleClass="mini-label"/><Label fx:id="cveLabel" text="0" styleClass="status-value"/></VBox>
+                    <Separator orientation="VERTICAL"/>
+                    <VBox spacing="1"><Label text="GENERIC" styleClass="mini-label"/><Label fx:id="genericLabel" text="0" styleClass="status-value"/></VBox>
+                    <Separator orientation="VERTICAL"/>
+                    <VBox spacing="1"><Label text="FAILED" styleClass="mini-label"/><Label fx:id="failedLabel" text="0" styleClass="status-value"/></VBox>
+                    <Separator orientation="VERTICAL"/>
+                    <VBox spacing="1"><Label text="FINGERPRINTS" styleClass="mini-label"/><Label fx:id="fingerprintLabel" text="0" styleClass="status-value"/></VBox>
+                    <Separator orientation="VERTICAL"/>
+                    <VBox spacing="1"><Label text="SECRET PATTERNS" styleClass="mini-label"/><Label fx:id="secretPatternLabel" text="0" styleClass="status-value"/></VBox>
+                    <Region HBox.hgrow="ALWAYS"/>
+                    <Label text="Theme" styleClass="mini-label"/>
+                    <ChoiceBox fx:id="themeChoiceBox" prefWidth="150"/>
+                </HBox>
+                <VBox spacing="8" styleClass="panel">
+                    <Label text="Scan Policy" styleClass="section-title"/>
+                    <HBox spacing="10" alignment="CENTER_LEFT">
+                        <Label text="Max Pages" styleClass="mini-label"/>
+                        <TextField fx:id="maxPagesField" text="30" prefWidth="60"/>
+                        <Label text="Max Depth" styleClass="mini-label"/>
+                        <TextField fx:id="maxDepthField" text="2" prefWidth="50"/>
+                        <Label text="Max Requests" styleClass="mini-label"/>
+                        <TextField fx:id="maxRequestsField" text="100" prefWidth="65"/>
+                        <Label text="Delay (ms)" styleClass="mini-label"/>
+                        <TextField fx:id="delayMillisField" text="100" prefWidth="65"/>
+                        <CheckBox fx:id="sameOriginCheckBox" text="Same origin only" selected="true"/>
+                    </HBox>
+                </VBox>
+                <VBox spacing="10" styleClass="panel">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Label text="Authentication (In-Memory)" styleClass="section-title"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button text="Clear" onAction="#clearAuthCredentials" styleClass="secondary-button"/>
+                        <Button fx:id="testAuthButton" text="Test Auth" onAction="#testAuthentication" styleClass="primary-button"/>
+                    </HBox>
+                    <HBox spacing="16" alignment="CENTER_LEFT">
+                        <CheckBox fx:id="authAutoDiscoverCheckBox" text="Auto-discover login" selected="true"/>
+                        <CheckBox fx:id="authEnabledCheckBox" text="Require auth"/>
+                        <CheckBox fx:id="authAutoRegisterCheckBox" text="Auto-register test account" selected="true"/>
+                    </HBox>
+                    <HBox spacing="8" alignment="CENTER_LEFT">
+                        <TextField fx:id="authUsernameField" promptText="Username / Email (optional)" prefWidth="200"/>
+                        <PasswordField fx:id="authPasswordField" promptText="Password (optional)" prefWidth="200"/>
+                        <TextField fx:id="authTestTargetField" promptText="Test target URL (optional)" HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                    <TitledPane text="Advanced Overrides" expanded="false">
+                        <content>
+                            <VBox spacing="8">
+                                <HBox spacing="8" alignment="CENTER_LEFT">
+                                    <TextField fx:id="authLoginUrlField" promptText="Login URL override" HBox.hgrow="ALWAYS"/>
+                                    <TextField fx:id="authProtectedProbeField" promptText="Protected route probe" HBox.hgrow="ALWAYS"/>
+                                </HBox>
+                                <HBox spacing="8" alignment="CENTER_LEFT">
+                                    <TextField fx:id="authUserFieldOverride" promptText="Username field" prefWidth="190"/>
+                                    <TextField fx:id="authPassFieldOverride" promptText="Password field" prefWidth="190"/>
+                                    <TextField fx:id="authSuccessIndicatorField" promptText="Success indicator" HBox.hgrow="ALWAYS"/>
+                                </HBox>
+                            </VBox>
+                        </content>
+                    </TitledPane>
+                    <HBox spacing="8" alignment="CENTER_LEFT" styleClass="auth-state-bar">
+                        <Label text="STATE" styleClass="mini-label"/>
+                        <Label fx:id="authStateLabel" text="NOT_CONFIGURED" styleClass="auth-state-pill"/>
+                        <Label fx:id="authDetailLabel" text="Credentials are never saved to disk." styleClass="muted-small" wrapText="true" HBox.hgrow="ALWAYS"/>
+                    </HBox>
+                </VBox>
+                <VBox spacing="8" styleClass="panel">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Label text="Datasets" styleClass="section-title"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Button text="Reload" onAction="#reloadDataset" styleClass="secondary-button"/>
+                        <Button fx:id="importButton" text="Import JSON" onAction="#importDefinition" styleClass="primary-button"/>
+                    </HBox>
+                    <GridPane hgap="20" vgap="6">
+                        <columnConstraints>
+                            <ColumnConstraints minWidth="120" prefWidth="135"/>
+                            <ColumnConstraints hgrow="ALWAYS"/>
+                        </columnConstraints>
+                        <Label text="DATASET" styleClass="mini-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                        <Label fx:id="datasetNameLabel" text="—" styleClass="body-copy" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                        <Label text="VERSION" styleClass="mini-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                        <Label fx:id="versionLabel" text="—" styleClass="body-copy" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                        <Label text="UPDATED" styleClass="mini-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                        <Label fx:id="updatedLabel" text="—" styleClass="body-copy" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+                        <Label text="USER PATH" styleClass="mini-label" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                        <Label fx:id="pathLabel" text="—" wrapText="true" styleClass="body-copy" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+                        <Label text="LAST LOADED" styleClass="mini-label" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                        <Label fx:id="lastLoadedLabel" text="—" styleClass="body-copy" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+                    </GridPane>
+                </VBox>
+            </children>
+            <padding><Insets bottom="4"/></padding>
+        </VBox>
+    </content>
+</ScrollPane>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="10">
+    <children>
+        <VBox spacing="3"><Label fx:id="headingLabel" styleClass="page-heading"/><Label fx:id="subtitleLabel" styleClass="page-subtitle"/></VBox>
+        <VBox spacing="8" styleClass="panel">
+            <Label fx:id="contentLabel" wrapText="true" styleClass="body-copy"/>
+        </VBox>
+    </children>
+</VBox>

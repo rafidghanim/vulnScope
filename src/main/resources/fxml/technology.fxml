@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8">
+    <children>
+        <SplitPane dividerPositions="0.20" VBox.vgrow="ALWAYS" styleClass="content-split">
+            <items>
+                <VBox spacing="6" styleClass="panel">
+                    <Label text="SCANS" styleClass="mini-label"/>
+                    <ListView fx:id="siteList" VBox.vgrow="ALWAYS">
+                        <placeholder><Label text="No scans." styleClass="muted-small"/></placeholder>
+                    </ListView>
+                </VBox>
+                <VBox spacing="8">
+                    <Label fx:id="headingLabel" text="Technologies" styleClass="section-title"/>
+                    <SplitPane orientation="VERTICAL" dividerPositions="0.66" VBox.vgrow="ALWAYS" styleClass="content-split">
+                        <items>
+                            <TableView fx:id="technologyTable">
+                                <columnResizePolicy>
+                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                                </columnResizePolicy>
+                                <placeholder><Label text="No technologies detected." styleClass="muted-small"/></placeholder>
+                                <columns>
+                                    <TableColumn fx:id="nameColumn" text="TECHNOLOGY" prefWidth="220"/>
+                                    <TableColumn fx:id="versionColumn" text="VERSION" prefWidth="110"/>
+                                    <TableColumn fx:id="categoryColumn" text="CATEGORY" prefWidth="175"/>
+                                    <TableColumn fx:id="confidenceColumn" text="CONFIDENCE" prefWidth="160"/>
+                                    <TableColumn fx:id="evidenceCountColumn" text="EVIDENCE" prefWidth="90"/>
+                                </columns>
+                            </TableView>
+                            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="details-scroll">
+                                <content>
+                                    <VBox spacing="6" styleClass="details-panel">
+                                        <Label fx:id="detailTitle" text="Select a technology" wrapText="true" styleClass="detail-cve"/>
+                                        <Label fx:id="evidenceLabel" text="" wrapText="true" styleClass="body-copy"/>
+                                    </VBox>
+                                </content>
+                            </ScrollPane>
+                        </items>
+                    </SplitPane>
+                </VBox>
+            </items>
+        </SplitPane>
+    </children>
+    <padding><Insets bottom="4"/></padding>
+</VBox>

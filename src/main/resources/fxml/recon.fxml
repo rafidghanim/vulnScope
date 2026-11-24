@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8">
+    <children>
+        <SplitPane dividerPositions="0.20" VBox.vgrow="ALWAYS" styleClass="content-split">
+            <items>
+                <VBox spacing="6" styleClass="panel">
+                    <Label text="SCANS" styleClass="mini-label"/>
+                    <TextField fx:id="siteFilterField" promptText="Filter site or date"/>
+                    <ListView fx:id="siteList" VBox.vgrow="ALWAYS">
+                        <placeholder><Label text="No scans." styleClass="muted-small"/></placeholder>
+                    </ListView>
+                </VBox>
+                <VBox spacing="8">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Label fx:id="reconHeading" text="Recon" styleClass="section-title"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="statsLabel" text="" styleClass="muted-small"/>
+                    </HBox>
+                    <HBox spacing="6" alignment="CENTER_LEFT">
+                        <TextField fx:id="sourceFilter" promptText="Source" prefWidth="110"/>
+                        <TextField fx:id="identifierFilter" promptText="Identifier" prefWidth="110"/>
+                        <ChoiceBox fx:id="severityFilter" prefWidth="120"/>
+                        <ChoiceBox fx:id="confidenceFilter" prefWidth="130"/>
+                        <TextField fx:id="patternFilter" promptText="Pattern" prefWidth="115"/>
+                        <TextField fx:id="searchField" promptText="Search" HBox.hgrow="ALWAYS"/>
+                        <Button text="Clear" onAction="#clearFilters" styleClass="ghost-button"/>
+                    </HBox>
+                    <SplitPane orientation="VERTICAL" dividerPositions="0.62" VBox.vgrow="ALWAYS" styleClass="content-split">
+                        <items>
+                            <TableView fx:id="reconTable">
+                                <columnResizePolicy>
+                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                                </columnResizePolicy>
+                                <placeholder><Label text="No secret exposures." styleClass="muted-small"/></placeholder>
+                                <columns>
+                                    <TableColumn fx:id="typeColumn" text="TYPE" prefWidth="190"/>
+                                    <TableColumn fx:id="identifierColumn" text="IDENTIFIER" prefWidth="125"/>
+                                    <TableColumn fx:id="valueColumn" text="MASKED VALUE" prefWidth="170"/>
+                                    <TableColumn fx:id="sourceColumn" text="SOURCE" prefWidth="170"/>
+                                    <TableColumn fx:id="lineColumn" text="LINE" prefWidth="55"/>
+                                    <TableColumn fx:id="confidenceColumn" text="CONF" prefWidth="75"/>
+                                    <TableColumn fx:id="severityColumn" text="SEVERITY" prefWidth="85"/>
+                                </columns>
+                            </TableView>
+                            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="details-scroll">
+                                <content>
+                                    <VBox spacing="6" styleClass="details-panel">
+                                        <Label fx:id="detailTitle" text="Select an exposure" wrapText="true" styleClass="detail-cve"/>
+                                        <Label fx:id="detailMetadata" wrapText="true" styleClass="body-copy"/>
+                                        <Label text="CONTEXT" styleClass="mini-label"/>
+                                        <Label fx:id="detailSnippet" text="—" wrapText="true" styleClass="mono-box" maxWidth="Infinity"/>
+                                        <HBox alignment="CENTER_LEFT" spacing="8">
+                                            <Button fx:id="openEndpointButton" text="Open Endpoint" onAction="#openSourceEndpoint" disable="true" styleClass="primary-button"/>
+                                            <Region HBox.hgrow="ALWAYS"/>
+                                            <Label text="Masked, never validated." styleClass="muted-small"/>
+                                        </HBox>
+                                    </VBox>
+                                </content>
+                            </ScrollPane>
+                        </items>
+                    </SplitPane>
+                </VBox>
+            </items>
+        </SplitPane>
+    </children>
+    <padding><Insets bottom="4"/></padding>
+</VBox>

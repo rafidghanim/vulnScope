@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" spacing="8">
+    <children>
+        <SplitPane dividerPositions="0.20" VBox.vgrow="ALWAYS" styleClass="content-split">
+            <items>
+                <VBox spacing="6" styleClass="panel">
+                    <Label text="SCANS" styleClass="mini-label"/>
+                    <ListView fx:id="siteList" VBox.vgrow="ALWAYS">
+                        <placeholder><Label text="No scans." styleClass="muted-small"/></placeholder>
+                    </ListView>
+                </VBox>
+                <VBox spacing="8">
+                    <HBox alignment="CENTER_LEFT" spacing="8">
+                        <Label fx:id="headingLabel" text="Findings" styleClass="section-title"/>
+                        <Region HBox.hgrow="ALWAYS"/>
+                        <Label fx:id="filterCountLabel" text="" styleClass="muted-small"/>
+                    </HBox>
+                    <HBox spacing="6" alignment="CENTER_LEFT">
+                        <ChoiceBox fx:id="severityFilter" prefWidth="115"/>
+                        <ChoiceBox fx:id="verificationFilter" prefWidth="130"/>
+                        <ChoiceBox fx:id="categoryFilter" prefWidth="155"/>
+                        <ChoiceBox fx:id="accessFilter" prefWidth="120"/>
+                        <ChoiceBox fx:id="technologyFilter" prefWidth="125"/>
+                        <ChoiceBox fx:id="confidenceFilter" prefWidth="125"/>
+                        <TextField fx:id="searchField" promptText="Search" HBox.hgrow="ALWAYS"/>
+                        <Button text="Clear" onAction="#clearFilters" styleClass="ghost-button"/>
+                    </HBox>
+                    <SplitPane dividerPositions="0.60" VBox.vgrow="ALWAYS" styleClass="content-split">
+                        <items>
+                            <TableView fx:id="findingsTable">
+                                <columnResizePolicy>
+                                    <TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/>
+                                </columnResizePolicy>
+                                <placeholder><Label text="No findings match." styleClass="muted-small"/></placeholder>
+                                <columns>
+                                    <TableColumn fx:id="severityColumn" text="SEVERITY" prefWidth="75"/>
+                                    <TableColumn fx:id="verificationColumn" text="STATE" prefWidth="100"/>
+                                    <TableColumn fx:id="accessColumn" text="ACCESS" prefWidth="95"/>
+                                    <TableColumn fx:id="titleColumn" text="TITLE" prefWidth="210"/>
+                                    <TableColumn fx:id="endpointColumn" text="PATH" prefWidth="165"/>
+                                    <TableColumn fx:id="idColumn" text="ID" prefWidth="140"/>
+                                    <TableColumn fx:id="confidenceColumn" text="CONF" prefWidth="65"/>
+                                    <TableColumn fx:id="statusColumn" text="REVIEW" prefWidth="95"/>
+                                </columns>
+                            </TableView>
+                            <ScrollPane fitToWidth="true" hbarPolicy="NEVER" styleClass="details-scroll">
+                                <content>
+                                    <VBox spacing="6" styleClass="details-panel">
+                                        <Label fx:id="detailTitle" text="Select a finding" wrapText="true" styleClass="detail-cve"/>
+                                        <Label fx:id="detailMetadata" wrapText="true" styleClass="detail-value-small"/>
+                                        <Label text="DESCRIPTION" styleClass="mini-label"/>
+                                        <Label fx:id="detailDescription" wrapText="true" styleClass="body-copy"/>
+                                        <Label text="EVIDENCE" styleClass="mini-label"/>
+                                        <Label fx:id="detailEvidence" wrapText="true" styleClass="body-copy"/>
+                                        <Label text="RECOMMENDATION" styleClass="mini-label"/>
+                                        <Label fx:id="detailRecommendation" wrapText="true" styleClass="body-copy"/>
+                                        <Label text="REFERENCES" styleClass="mini-label"/>
+                                        <Label fx:id="detailReferences" wrapText="true" styleClass="muted-small"/>
+                                        <HBox spacing="6">
+                                            <Button fx:id="openEndpointButton" text="Endpoint" onAction="#openSourceEndpoint" styleClass="ghost-button"/>
+                                            <Button fx:id="confirmButton" text="Confirm" onAction="#confirmFinding" styleClass="secondary-button"/>
+                                            <Button fx:id="falsePositiveButton" text="False Pos" onAction="#markFalsePositive" styleClass="ghost-button"/>
+                                            <Button fx:id="resetStatusButton" text="Reset" onAction="#resetFindingStatus" styleClass="ghost-button"/>
+                                        </HBox>
+                                    </VBox>
+                                </content>
+                            </ScrollPane>
+                        </items>
+                    </SplitPane>
+                </VBox>
+            </items>
+        </SplitPane>
+    </children>
+    <padding><Insets bottom="4"/></padding>
+</VBox>
