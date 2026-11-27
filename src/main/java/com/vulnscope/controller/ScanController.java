@@ -1,4 +1,3 @@
-// TODO(rafid): handle non-blocking credential prompt cancellation
 package com.vulnscope.controller;
 
 import com.vulnscope.auth.AuthConfig;
