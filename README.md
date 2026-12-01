@@ -13,14 +13,11 @@ Automated findings are potential or informational observations only. A match doe
 - static links, forms, parameters, scripts, stylesheets, robots, sitemap, metadata, and linked source-map discovery
 - JSON-driven vulnerability definitions, technology fingerprints, and precompiled secret patterns
 - evidence, confidence, deduplication, risk ordering, and scan/site ownership
-- JSON history with deletion and TXT/JSON report export
-- offline two-site demo
+- JSON history with deletion and TXT/JSON/Markdown/HTML/PDF report export
 
 ## Architecture summary
 
-```
-
-See [project structure](docs/development/project-structure.md) for the file inventory.mermaid
+```mermaid
 flowchart LR
     UI[JavaFX/FXML] --> C[Controllers]
     C --> E[ScanEngine]
@@ -32,17 +29,13 @@ flowchart LR
     R --> P[History + reports + scoped GUI]
 ```
 
-See [project structure](docs/development/project-structure.md) for the file inventory.
-
 `ServiceRegistry` wires the application together. Controllers handle UI events, services manage scanning and persistence, scanners implement individual checks, repositories load JSON datasets, and models hold domain state. The active scan path runs through `FingerprintEngine`, `VulnerabilityDefinition`, `DetectionEngine`, and `Finding`.
 
 See the [developer documentation index](docs/README.md) for the dependency map, scan pipeline, schemas, and extension guides.
 
 ## Project structure
 
-```
-
-See [project structure](docs/development/project-structure.md) for the file inventory.text
+```text
 src/main/java/com/vulnscope/
 ├── controller/   JavaFX adapters and shared selection
 ├── exception/    user-oriented domain failures
@@ -65,27 +58,19 @@ See [project structure](docs/development/project-structure.md) for the file inve
 
 Requirements: JDK 21+ and Maven.
 
-```
-
-See [project structure](docs/development/project-structure.md) for the file inventory.bash
+```bash
 mvn clean javafx:run
 ```
 
-See [project structure](docs/development/project-structure.md) for the file inventory.
-
 Verification:
 
-```
-
-See [project structure](docs/development/project-structure.md) for the file inventory.bash
+```bash
 mvn clean test
 mvn clean package
 mvn javadoc:javadoc
 ```
 
-See [project structure](docs/development/project-structure.md) for the file inventory.
-
-Dependencies are JavaFX Controls/FXML 21.0.4, Gson 2.11.0, jsoup 1.18.1, and JUnit Jupiter 5.11.0.
+Dependencies are JavaFX Controls/FXML 21.0.4, Gson 2.11.0, jsoup 1.18.1, Flexmark 0.64.8, OpenHTMLtoPDF 1.0.10, JUnit Jupiter 5.11.0, and ProGuard 7.7.0.
 
 ## How scanning works
 
@@ -99,10 +84,6 @@ The UI validates the target URL and runs `ScanEngine` inside a JavaFX `Task`. Fr
 - Vulnerability schema: `src/main/resources/schema/vulnerability-schema.json`
 
 Settings can reload all three repositories, and vulnerability definitions also support validated import into the per-user dataset. For format details, see the guides for [vulnerability definitions](docs/development/adding-vulnerability-definition.md), [fingerprints](docs/development/adding-technology-fingerprint.md), and [secret patterns](docs/development/adding-secret-pattern.md).
-
-## Demo
-
-Open New Scan -> Load Demo Scan. The offline demo generates separate results for `https://test.local` and `https://demo.local`, including scoped endpoints, technology versions, configuration findings, potential CVE matches, and masked fake secrets. You can switch between sites on the Endpoints and Recon pages to check isolation.
 
 ## Safety model
 
