@@ -105,11 +105,11 @@ VulnScope correlates observable responses, technology fingerprints, configuratio
 
 ## Tim Pengembang
 
-| Nama | NIM | GitHub |
-| --- | --- | --- |
-| Olivia Amelinda Deaputri | L0125027 | [oliviaamlnd](https://github.com/oliviaamlnd) |
-| Abdillah Jundan Syauqi | L0125031 | [AJUqi36](https://github.com/AJUqi36) |
-| Rafid Ghani Mahadri | L0125063 | [rafidghanim](https://github.com/rafidghanim) |
+| Nama | NIM | GitHub | Kontribusi |
+| --- | --- | --- | --- |
+| Olivia Amelinda Deaputri | L0125027 | [oliviaamlnd](https://github.com/oliviaamlnd) | JavaFX UI, FXML, Controllers & Docs Arsitektur |
+| Abdillah Jundan Syauqi | L0125031 | [AJUqi36](https://github.com/AJUqi36) | Domain Model, Dataset/Repository, Reporting & ADR |
+| Rafid Ghani Mahadri | L0125063 | [rafidghanim](https://github.com/rafidghanim) | Scan Engine, Scanner, Auth/Verifikasi & Build |
 
 | Keterangan | Detail |
 | --- | --- |
