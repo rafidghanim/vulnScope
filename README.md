@@ -102,3 +102,18 @@ Fingerprints and regex rules are heuristic, so websites can hide or spoof versio
 ## Disclaimer
 
 VulnScope correlates observable responses, technology fingerprints, configuration indicators, and vulnerability definitions. Treat every finding as a lead that requires manual verification rather than proof of exploitability.
+
+## Tim Pengembang
+
+| Nama | NIM | GitHub |
+| --- | --- | --- |
+| Olivia Amelinda Deaputri | L0125027 | [oliviaamlnd](https://github.com/oliviaamlnd) |
+| Abdillah Jundan Syauqi | L0125031 | [AJUqi36](https://github.com/AJUqi36) |
+| Rafid Ghani Mahadri | L0125063 | [rafidghanim](https://github.com/rafidghanim) |
+
+| Keterangan | Detail |
+| --- | --- |
+| Mata Kuliah | Pemrograman Berorientasi Objek |
+| Dosen Pengampu | Arif Rohmadi, S.Kom., M.Cs. |
+| Universitas | Universitas Sebelas Maret |
+| Semester | Ganjil 2026/2027 |
