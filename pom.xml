@@ -163,6 +163,92 @@
             </plugin>
 
             <!-- ProGuard -->
+            <plugin>
+                <groupId>com.github.wvengen</groupId>
+                <artifactId>proguard-maven-plugin</artifactId>
+                <version>2.7.0</version>
+
+                <executions>
+                    <execution>
+                        <id>obfuscate</id>
+                        <phase>package</phase>
+                        <goals>
+                            <goal>proguard</goal>
+                        </goals>
+                    </execution>
+                </executions>
+
+                <configuration>
+                    <proguardVersion>${proguard.version}</proguardVersion>
+
+                    <libs>
+                        <lib>${java.home}/jmods/java.base.jmod</lib>
+                        <lib>${java.home}/jmods/java.net.http.jmod</lib>
+                        <lib>${java.home}/jmods/java.logging.jmod</lib>
+                        <lib>${java.home}/jmods/java.desktop.jmod</lib>
+                    </libs>
+
+                    <injar>${project.build.finalName}.jar</injar>
+                    <outjar>${project.build.finalName}-obfuscated.jar</outjar>
+
+                    <options>
+
+                        <!-- Application entry point and JavaFX Application subclass -->
+                        <option>-keep public class com.vulnscope.Main {
+                            public static void main(java.lang.String[]);
+                        }</option>
+                        <option>-keep public class * extends javafx.application.Application {
+                            public &lt;init&gt;();
+                            public void start(javafx.stage.Stage);
+                        }</option>
+
+                        <!-- Preserve metadata -->
+                        <option>-keepattributes *Annotation*,Signature,InnerClasses,EnclosingMethod,Record</option>
+
+                        <!-- Preserve FXML controllers -->
+                        <option>-keep class com.vulnscope.controller.** {
+                            *;
+                        }</option>
+
+                        <!-- Preserve enums and Gson-serialized models/DTOs -->
+                        <option>-keepclassmembers enum * {
+                            public static **[] values();
+                            public static ** valueOf(java.lang.String);
+                        }</option>
+                        <option>-keep class com.vulnscope.model.** { *; }</option>
+                        <option>-keep class com.vulnscope.auth.AuthConfig { *; }</option>
+                        <option>-keep class com.vulnscope.repository.CweMappingRepository$* { *; }</option>
+
+                        <!-- Adapt FXML references -->
+                        <option>-adaptresourcefilecontents **.fxml</option>
+
+                        <!-- Obfuscation -->
+                        <option>-flattenpackagehierarchy a</option>
+                        <option>-allowaccessmodification</option>
+
+                        <!-- Conservative processing -->
+                        <option>-dontshrink</option>
+                        <option>-dontoptimize</option>
+                        <option>-dontwarn</option>
+
+                    </options>
+                </configuration>
+
+                <dependencies>
+                    <dependency>
+                        <groupId>com.guardsquare</groupId>
+                        <artifactId>proguard-base</artifactId>
+                        <version>7.7.0</version>
+                    </dependency>
+
+                    <dependency>
+                        <groupId>com.guardsquare</groupId>
+                        <artifactId>proguard-core</artifactId>
+                        <version>9.1.10</version>
+                    </dependency>
+                </dependencies>
+            </plugin>
+
         </plugins>
     </build>
 
